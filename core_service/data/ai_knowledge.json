@@ -1,0 +1,56 @@
+{
+  "conflits": [
+    {
+      "description": "la couleur ne correspond pas au design",
+      "solutions": [
+        "vérifier la charte graphique",
+        "explorer la palette de couleur",
+        "vérifier le cahier de charge"
+      ]
+    },
+    {
+      "description": "on a demandé le bleu clair tu as mis le bleu royal",
+      "solutions": [
+        "vérifier le cahier de charge pour être sûr des couleurs à utiliser"
+      ]
+    },
+    {
+      "description": "la disposition sur mobile est différente de celle sur web",
+      "solutions": [
+        "vérifier la cohérence des maquettes entre les versions mobile et web"
+      ]
+    },
+    {
+      "description": "le designer souhaite utiliser une palette pastel pour transmettre une atmosphère douce et artistique, tandis que le développeur préfère des couleurs plus contrastées pour une meilleure lisibilité et accessibilité.",
+      "solutions": [
+        "trouver un compromis en ajustant la saturation pour concilier esthétique et accessibilité"
+      ]
+    },
+    {
+      "description": "les couleurs utilisées sont sombres",
+      "solutions": [
+        "vérifier la charte graphique et ajuster la luminosité",
+        "vérifier la palette de couleur afin de choisir des couleurs plus gaies "
+      ]
+    },
+    {
+      "description": "Sur la version mobile de la page d’accueil, les boutons ne sont pas centrés comme sur la maquette. Le designer remarque un désalignement horizontal sur certains écrans.",
+      "solutions": [
+        "Vérifier le CSS responsive, notamment les propriétés justify-content et align-items, puis ajuster les marges dans les media queries pour s'assurer que les éléments soient bien centrés sur tous les formats d’écran."
+      ]
+    },
+    {
+      "description": "Le développeur a remarqué que certaines couleurs appliquées sur le site ne correspondent pas exactement à la charte graphique définie par le designer.\nPar exemple, le bouton principal utilise un bleu #007BFF au lieu du #0055CC spécifié dans la maquette Figma.\nCela crée une incohérence visuelle entre les différentes pages et perturbe la cohérence du design global.",
+      "solutions": [
+        "il faut verifier encore la charte graphique et le cahier de charge "
+      ]
+    },
+    {
+      "description": "le developpeur n'a pas respecté la couleur initiale du design de l'application",
+      "solutions": [
+        "verifier la palette de couleurs",
+        "il faut verifier le cahier de charge"
+      ]
+    }
+  ]
+}

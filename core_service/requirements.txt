@@ -1,0 +1,9 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+SQLAlchemy==2.0.44
+psycopg2-binary==2.9.10
+python-dotenv==1.0.0
+pydantic==1.10.11
+
+
+# ces paquets sont nécessaires pour FastAPI (API), SQLAlchemy (ORM), et la connexion PostgreSQL.
